@@ -134,17 +134,13 @@ A total of **10 PDF reports** are provided: five from the manual workflow and fi
 
 The experimental images are also available through a dedicated SiteScope account.
 
-SiteScope allows the 360° images to be opened in the interactive panorama viewer and provides access to the associated experimental records.
-
 **SiteScope:** https://sitescope.smart-crg.com/app/projects/iros-workshop-demo
 
 **Username:** iros_demo
 
 **Password:** IROSdemo26!SiteScope
 
-After logging in, open the **IROS Workshop Demo** project to access the experimental data.
-
-The demonstration account is provided for viewing the experimental material associated with this repository.
+After logging in, open the **IROS Workshop Demo** project to access the experimental data. The demonstration account is provided for only viewing the experimental material associated with this repository.
 
 ## Dataset Summary
 
